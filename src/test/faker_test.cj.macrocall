@@ -1,0 +1,230 @@
+package cangjie_faker.test
+
+import cangjie_faker.Faker
+import cangjie_faker.Locale
+
+import std.unittest.*
+import std.unittest.testmacro.*
+
+/* ===== Emitted by MacroCall @Test in faker_test.cj:9:1 ===== */
+@Attribute[TEST_GENERATED] class TestCase_testSeedReproducible <: TestClass {
+    public override func asTestSuite(): TestSuite {
+        
+        let suiteConfiguration = classConfiguration()
+        let suiteBuilder = TestSuite.builder("TestCase_testSeedReproducible").configure(suiteConfiguration)
+        
+        { => let caseConfig = Configuration()
+            caseConfig.set(KeyFromTopLevel.fromTopLevel, true)
+            
+            let testSeedReproducibleTestFunc = { => testSeedReproducible();() }
+            suiteBuilder.add(
+            UnitTestCase.create(
+            "testSeedReproducible",
+            configuration: caseConfig,
+            body: testSeedReproducibleTestFunc
+            )
+            )
+            
+        }()
+        
+        return suiteBuilder.build()
+    }
+    init() {
+    }
+    private func classConfiguration(): Configuration {
+        let configuration = Configuration()
+        configuration.set(KeyFromTopLevel.fromTopLevel, true)
+        
+        return configuration
+    }
+    private func inheritedFromClassAnnotatedByTestTemplate < T >(): TestSuite where T <: TestClass {
+        throw Exception("Unreachable code")
+    }
+}
+func testSeedReproducible() {
+    let f1 = Faker(42u64, Locale.En)
+    let f2 = Faker(42u64, Locale.En)
+    expectEqual("f1.name()", "f2.name()", f1.name(), f2.name(), isDelta: false,)
+    expectEqual("f1.email()", "f2.email()", f1.email(), f2.email(), isDelta: false,)
+    expectEqual("f1.uuid()", "f2.uuid()", f1.uuid(), f2.uuid(), isDelta: false,)
+}
+
+
+interface TestPackageExtension_TestCase_testSeedReproducible {
+    func registerTestCase_testSeedReproducible(): Unit
+}
+extend TestPackage <: TestPackageExtension_TestCase_testSeedReproducible {
+    @Attribute[TEST_REGISTER]
+    public func registerTestCase_testSeedReproducible() {
+        registerSuite({ => TestCase_testSeedReproducible().asTestSuite() })
+    }
+}
+
+/* ===== End of the Emit ===== */
+
+/* ===== Emitted by MacroCall @Test in faker_test.cj:18:1 ===== */
+@Attribute[TEST_GENERATED] class TestCase_testEmailFormat <: TestClass {
+    public override func asTestSuite(): TestSuite {
+        
+        let suiteConfiguration = classConfiguration()
+        let suiteBuilder = TestSuite.builder("TestCase_testEmailFormat").configure(suiteConfiguration)
+        
+        { => let caseConfig = Configuration()
+            caseConfig.set(KeyFromTopLevel.fromTopLevel, true)
+            
+            let testEmailFormatTestFunc = { => testEmailFormat();() }
+            suiteBuilder.add(
+            UnitTestCase.create(
+            "testEmailFormat",
+            configuration: caseConfig,
+            body: testEmailFormatTestFunc
+            )
+            )
+            
+        }()
+        
+        return suiteBuilder.build()
+    }
+    init() {
+    }
+    private func classConfiguration(): Configuration {
+        let configuration = Configuration()
+        configuration.set(KeyFromTopLevel.fromTopLevel, true)
+        
+        return configuration
+    }
+    private func inheritedFromClassAnnotatedByTestTemplate < T >(): TestSuite where T <: TestClass {
+        throw Exception("Unreachable code")
+    }
+}
+func testEmailFormat() {
+    let faker = Faker(42u64, Locale.En)
+    let email = faker.email()
+    expectEqual("email.contains(\"@\")", "true", email.contains("@"), true, isDelta: false,)
+    expectEqual("email.contains(\".\")", "true", email.contains("."), true, isDelta: false,)
+}
+
+
+interface TestPackageExtension_TestCase_testEmailFormat {
+    func registerTestCase_testEmailFormat(): Unit
+}
+extend TestPackage <: TestPackageExtension_TestCase_testEmailFormat {
+    @Attribute[TEST_REGISTER]
+    public func registerTestCase_testEmailFormat() {
+        registerSuite({ => TestCase_testEmailFormat().asTestSuite() })
+    }
+}
+
+/* ===== End of the Emit ===== */
+
+/* ===== Emitted by MacroCall @Test in faker_test.cj:26:1 ===== */
+@Attribute[TEST_GENERATED] class TestCase_testUuidVersionAndVariant <: TestClass {
+    public override func asTestSuite(): TestSuite {
+        
+        let suiteConfiguration = classConfiguration()
+        let suiteBuilder = TestSuite.builder("TestCase_testUuidVersionAndVariant").configure(suiteConfiguration)
+        
+        { => let caseConfig = Configuration()
+            caseConfig.set(KeyFromTopLevel.fromTopLevel, true)
+            
+            let testUuidVersionAndVariantTestFunc = { => testUuidVersionAndVariant();() }
+            suiteBuilder.add(
+            UnitTestCase.create(
+            "testUuidVersionAndVariant",
+            configuration: caseConfig,
+            body: testUuidVersionAndVariantTestFunc
+            )
+            )
+            
+        }()
+        
+        return suiteBuilder.build()
+    }
+    init() {
+    }
+    private func classConfiguration(): Configuration {
+        let configuration = Configuration()
+        configuration.set(KeyFromTopLevel.fromTopLevel, true)
+        
+        return configuration
+    }
+    private func inheritedFromClassAnnotatedByTestTemplate < T >(): TestSuite where T <: TestClass {
+        throw Exception("Unreachable code")
+    }
+}
+func testUuidVersionAndVariant() {
+    let faker = Faker(42u64, Locale.En)
+    let uuid = faker.uuid()
+    let parts = uuid.split("-")
+    expectEqual("parts.size", "5", parts.size, 5, isDelta: false,)
+    expectEqual("parts[2].startsWith(\"4\")", "true", parts[2].startsWith("4"), true, isDelta: false,)
+    let variantChar = parts[3].toRuneArray()[0]
+    expectEqual("\"89ab\".toRuneArray().contains(variantChar)", "true", "89ab".toRuneArray().contains(variantChar), true, isDelta: false,)
+}
+
+
+interface TestPackageExtension_TestCase_testUuidVersionAndVariant {
+    func registerTestCase_testUuidVersionAndVariant(): Unit
+}
+extend TestPackage <: TestPackageExtension_TestCase_testUuidVersionAndVariant {
+    @Attribute[TEST_REGISTER]
+    public func registerTestCase_testUuidVersionAndVariant() {
+        registerSuite({ => TestCase_testUuidVersionAndVariant().asTestSuite() })
+    }
+}
+
+/* ===== End of the Emit ===== */
+
+/* ===== Emitted by MacroCall @Test in faker_test.cj:37:1 ===== */
+@Attribute[TEST_GENERATED] class TestCase_testDifferentSeedsProduceDifferentOutput <: TestClass {
+    public override func asTestSuite(): TestSuite {
+        
+        let suiteConfiguration = classConfiguration()
+        let suiteBuilder = TestSuite.builder("TestCase_testDifferentSeedsProduceDifferentOutput").configure(suiteConfiguration)
+        
+        { => let caseConfig = Configuration()
+            caseConfig.set(KeyFromTopLevel.fromTopLevel, true)
+            
+            let testDifferentSeedsProduceDifferentOutputTestFunc = { => testDifferentSeedsProduceDifferentOutput();() }
+            suiteBuilder.add(
+            UnitTestCase.create(
+            "testDifferentSeedsProduceDifferentOutput",
+            configuration: caseConfig,
+            body: testDifferentSeedsProduceDifferentOutputTestFunc
+            )
+            )
+            
+        }()
+        
+        return suiteBuilder.build()
+    }
+    init() {
+    }
+    private func classConfiguration(): Configuration {
+        let configuration = Configuration()
+        configuration.set(KeyFromTopLevel.fromTopLevel, true)
+        
+        return configuration
+    }
+    private func inheritedFromClassAnnotatedByTestTemplate < T >(): TestSuite where T <: TestClass {
+        throw Exception("Unreachable code")
+    }
+}
+func testDifferentSeedsProduceDifferentOutput() {
+    let f1 = Faker(42u64, Locale.En)
+    let f2 = Faker(43u64, Locale.En)
+    expectEqual("f1.name() != f2.name()", "true", f1.name() != f2.name(), true, isDelta: false,)
+}
+
+
+interface TestPackageExtension_TestCase_testDifferentSeedsProduceDifferentOutput {
+    func registerTestCase_testDifferentSeedsProduceDifferentOutput(): Unit
+}
+extend TestPackage <: TestPackageExtension_TestCase_testDifferentSeedsProduceDifferentOutput {
+    @Attribute[TEST_REGISTER]
+    public func registerTestCase_testDifferentSeedsProduceDifferentOutput() {
+        registerSuite({ => TestCase_testDifferentSeedsProduceDifferentOutput().asTestSuite() })
+    }
+}
+
+/* ===== End of the Emit ===== */
