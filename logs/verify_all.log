@@ -1,0 +1,112 @@
+[1/6] clean (best-effort; Windows may briefly lock test-runner temp files)
+       WARN: cjpm clean skipped (locked target/). A rebuild will still validate the project.
+[2/6] build
+cjpm build success
+[3/6] test
+[?25l[0J7[;r8
+[1F7[9999E8[0J7[;r8
+[1F7[9999E8[0J7[;r8
+[1F7[9999E8[0J7[;r8
+[1F7[9999E8[0J7[;r8
+
+[2F7[9999E[1F
+passed: 0, failed: 0                   0% [90m[[0m[90m--------------------[0m[90m][0m  0/2 (00:00:01) 8[0J7[;r8
+
+[2F7[9999E[1F
+passed: 0, failed: 0                   0% [90m[[0m[90m--------------------[0m[90m][0m  0/2 (00:00:01) 8[0J7[;r8
+
+[2F7[9999E[1F
+passed: 0, failed: 0                   0% [90m[[0m[90m--------------------[0m[90m][0m  0/2 (00:00:02) 8[0J7[;r8
+
+[2F7[9999E[1F
+passed: 0, failed: 0                   0% [90m[[0m[90m--------------------[0m[90m][0m  0/2 (00:00:02) 8--------------------------------------------------------------------------------------------------
+TP: [33mcangjie_faker.faker[0m, time elapsed: 7907300 ns, RESULT:
+    TCS: [33mTestCase_testDeterminismEn[0m, time elapsed: 1108400 ns, RESULT:
+    [[32m PASSED [0m] CASE: testDeterminismEn (239600 ns)
+    TCS: [33mTestCase_testDeterminismZhCN[0m, time elapsed: 188500 ns, RESULT:
+    [[32m PASSED [0m] CASE: testDeterminismZhCN (16900 ns)
+    TCS: [33mTestCase_testGoldenSampleEnSeed42[0m, time elapsed: 162900 ns, RESULT:
+    [[32m PASSED [0m] CASE: testGoldenSampleEnSeed42 (13700 ns)
+    TCS: [33mTestCase_testGoldenSampleZhSeed42[0m, time elapsed: 160300 ns, RESULT:
+    [[32m PASSED [0m] CASE: testGoldenSampleZhSeed42 (13800 ns)
+    TCS: [33mTestCase_testLegalityEn[0m, time elapsed: 1311800 ns, RESULT:
+    [[32m PASSED [0m] CASE: testLegalityEn (1105800 ns)
+    TCS: [33mTestCase_testLegalityZhCN[0m, time elapsed: 1236900 ns, RESULT:
+    [[32m PASSED [0m] CASE: testLegalityZhCN (1008400 ns)
+    TCS: [33mTestCase_testBoundarySeeds[0m, time elapsed: 281200 ns, RESULT:
+    [[32m PASSED [0m] CASE: testBoundarySeeds (84500 ns)
+    TCS: [33mTestCase_testConsecutiveCalls[0m, time elapsed: 183200 ns, RESULT:
+    [[32m PASSED [0m] CASE: testConsecutiveCalls (29500 ns)
+    TCS: [33mTestCase_testDifferentSeedsDiffer[0m, time elapsed: 162100 ns, RESULT:
+    [[32m PASSED [0m] CASE: testDifferentSeedsDiffer (8200 ns)
+    TCS: [33mTestCase_testLocaleFormatDifference[0m, time elapsed: 164700 ns, RESULT:
+    [[32m PASSED [0m] CASE: testLocaleFormatDifference (13300 ns)
+    TCS: [33mTestCase_testValidatorRejectsInvalid[0m, time elapsed: 165000 ns, RESULT:
+    [[32m PASSED [0m] CASE: testValidatorRejectsInvalid (16800 ns)
+    TCS: [33mTestCase_testLeapYearRule[0m, time elapsed: 143200 ns, RESULT:
+    [[32m PASSED [0m] CASE: testLeapYearRule (7600 ns)
+    TCS: [33mTestCase_testWordListVersion[0m, time elapsed: 136400 ns, RESULT:
+    [[32m PASSED [0m] CASE: testWordListVersion (4300 ns)
+    TCS: [33mTestCase_testScenarioNormalAllValid[0m, time elapsed: 487000 ns, RESULT:
+    [[32m PASSED [0m] CASE: testScenarioNormalAllValid (321700 ns)
+    TCS: [33mTestCase_testScenarioBoundaryAllValid[0m, time elapsed: 406500 ns, RESULT:
+    [[32m PASSED [0m] CASE: testScenarioBoundaryAllValid (254500 ns)
+    TCS: [33mTestCase_testScenarioInvalidDetected[0m, time elapsed: 300600 ns, RESULT:
+    [[32m PASSED [0m] CASE: testScenarioInvalidDetected (155800 ns)
+    TCS: [33mTestCase_testScenarioTags[0m, time elapsed: 144600 ns, RESULT:
+    [[32m PASSED [0m] CASE: testScenarioTags (5200 ns)
+Summary: TOTAL: 17
+    [32mPASSED[0m: 17, [32mSKIPPED[0m: 0, ERROR: 0
+    [31mFAILED[0m: 0
+--------------------------------------------------------------------------------------------------
+TP: [33mcangjie_faker.sqlstore[0m, time elapsed: 1093100 ns, RESULT:
+    TCS: [33mTestCase_testSqlInsertAndReadBack[0m, time elapsed: 832500 ns, RESULT:
+    [[32m PASSED [0m] CASE: testSqlInsertAndReadBack (218600 ns)
+    TCS: [33mTestCase_testSqlZhCN[0m, time elapsed: 179000 ns, RESULT:
+    [[32m PASSED [0m] CASE: testSqlZhCN (25900 ns)
+Summary: TOTAL: 2
+    [32mPASSED[0m: 2, [32mSKIPPED[0m: 0, ERROR: 0
+    [31mFAILED[0m: 0
+--------------------------------------------------------------------------------------------------
+Project tests finished, time elapsed: 42342500 ns, RESULT:
+TP: [33mcangjie_faker[0m.*, time elapsed: 42256700 ns, RESULT:
+    PASSED:
+    TP: [33mcangjie_faker.faker[0m, time elapsed: 7907300 ns
+    TP: [33mcangjie_faker.sqlstore[0m, time elapsed: 1093100 ns
+Summary: TOTAL: 19
+    [32mPASSED[0m: 19, [32mSKIPPED[0m: 0, ERROR: 0
+    [31mFAILED[0m: 0
+--------------------------------------------------------------------------------------------------
+[0J7[;r8[?25hcjpm test success
+[4/6] demo
+============================================================
+ Cangjie Faker - 测试数据生成器 demo (seed=42)
+============================================================
+
+--- Locale: en (英文) ---
+name:     Robert Hernandez
+email:    mary.smith@example.com
+phone:    +1-390-745-5883
+address:  9095 Main St, Georgetown
+dateTime: 2024-06-21T17:57:53Z
+uuid:     9429ec96-5427-470a-bcec-47105e1843d7
+
+--- Locale: zh-CN (简体中文) ---
+name:     陈丽
+email:    lifang@example.com
+phone:    +86-150-5790-4345
+address:  四川省鼓楼区解放路59号
+dateTime: 2024-06-21T17:57:53Z
+uuid:     9429ec96-5427-470a-bcec-47105e1843d7
+[5/6] verify (determinism + legality)
+== determinism check ==
+same seed + locale + call order => identical: true
+== legality check (200 records) ==
+valid records: 200/200
+[6/6] sql integration
+== SQL integration (std.database.sql + in-memory driver) ==
+parameters bound and rows inserted: 8
+unique-constraint conflicts detected: 1
+read-back fields matched: 8
+table row count: 8
+ALL CHECKS PASSED

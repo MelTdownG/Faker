@@ -1,0 +1,4 @@
+== determinism check ==
+same seed + locale + call order => identical: true
+== legality check (200 records) ==
+valid records: 200/200
