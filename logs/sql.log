@@ -1,0 +1,5 @@
+== SQL integration (std.database.sql + in-memory driver) ==
+parameters bound and rows inserted: 8
+unique-constraint conflicts detected: 1
+read-back fields matched: 8
+table row count: 8

@@ -1,0 +1,19 @@
+============================================================
+ Cangjie Faker - 测试数据生成器 demo (seed=42)
+============================================================
+
+--- Locale: en (英文) ---
+name:     Robert Hernandez
+email:    mary.smith@example.com
+phone:    +1-390-745-5883
+address:  9095 Main St, Georgetown
+dateTime: 2024-06-21T17:57:53Z
+uuid:     9429ec96-5427-470a-bcec-47105e1843d7
+
+--- Locale: zh-CN (简体中文) ---
+name:     陈丽
+email:    lifang@example.com
+phone:    +86-150-5790-4345
+address:  四川省鼓楼区解放路59号
+dateTime: 2024-06-21T17:57:53Z
+uuid:     9429ec96-5427-470a-bcec-47105e1843d7

@@ -1,0 +1,71 @@
+[?25l[0J7[;r8
+[1F7[9999E8[0J7[;r8
+[1F7[9999E8[0J7[;r8
+[1F7[9999E8[0J7[;r8
+
+[2F7[9999E[1F
+passed: 0, failed: 0                  0% [90m[[0m[90m--------------------[0m[90m][0m  0/17 (00:00:01) 8[0J7[;r8
+
+[2F7[9999E[1F
+passed: 0, failed: 0                  0% [90m[[0m[90m--------------------[0m[90m][0m  0/17 (00:00:01) 8[0J7[;r8
+
+[2F7[9999E[1F
+passed: 0, failed: 0                  0% [90m[[0m[90m--------------------[0m[90m][0m  0/17 (00:00:01) 8--------------------------------------------------------------------------------------------------
+TP: [33mcangjie_faker.sqlstore[0m, time elapsed: 1315300 ns, RESULT:
+    TCS: [33mTestCase_testSqlInsertAndReadBack[0m, time elapsed: 1053700 ns, RESULT:
+    [[32m PASSED [0m] CASE: testSqlInsertAndReadBack (253400 ns)
+    TCS: [33mTestCase_testSqlZhCN[0m, time elapsed: 181200 ns, RESULT:
+    [[32m PASSED [0m] CASE: testSqlZhCN (27200 ns)
+Summary: TOTAL: 2
+    [32mPASSED[0m: 2, [32mSKIPPED[0m: 0, ERROR: 0
+    [31mFAILED[0m: 0
+--------------------------------------------------------------------------------------------------
+TP: [33mcangjie_faker.faker[0m, time elapsed: 7967700 ns, RESULT:
+    TCS: [33mTestCase_testDeterminismEn[0m, time elapsed: 963400 ns, RESULT:
+    [[32m PASSED [0m] CASE: testDeterminismEn (245900 ns)
+    TCS: [33mTestCase_testDeterminismZhCN[0m, time elapsed: 181500 ns, RESULT:
+    [[32m PASSED [0m] CASE: testDeterminismZhCN (16200 ns)
+    TCS: [33mTestCase_testGoldenSampleEnSeed42[0m, time elapsed: 178100 ns, RESULT:
+    [[32m PASSED [0m] CASE: testGoldenSampleEnSeed42 (14300 ns)
+    TCS: [33mTestCase_testGoldenSampleZhSeed42[0m, time elapsed: 175100 ns, RESULT:
+    [[32m PASSED [0m] CASE: testGoldenSampleZhSeed42 (15200 ns)
+    TCS: [33mTestCase_testLegalityEn[0m, time elapsed: 1409200 ns, RESULT:
+    [[32m PASSED [0m] CASE: testLegalityEn (1201300 ns)
+    TCS: [33mTestCase_testLegalityZhCN[0m, time elapsed: 1294800 ns, RESULT:
+    [[32m PASSED [0m] CASE: testLegalityZhCN (1098500 ns)
+    TCS: [33mTestCase_testBoundarySeeds[0m, time elapsed: 248800 ns, RESULT:
+    [[32m PASSED [0m] CASE: testBoundarySeeds (75900 ns)
+    TCS: [33mTestCase_testConsecutiveCalls[0m, time elapsed: 178500 ns, RESULT:
+    [[32m PASSED [0m] CASE: testConsecutiveCalls (25800 ns)
+    TCS: [33mTestCase_testDifferentSeedsDiffer[0m, time elapsed: 164700 ns, RESULT:
+    [[32m PASSED [0m] CASE: testDifferentSeedsDiffer (7900 ns)
+    TCS: [33mTestCase_testLocaleFormatDifference[0m, time elapsed: 168200 ns, RESULT:
+    [[32m PASSED [0m] CASE: testLocaleFormatDifference (11000 ns)
+    TCS: [33mTestCase_testValidatorRejectsInvalid[0m, time elapsed: 168100 ns, RESULT:
+    [[32m PASSED [0m] CASE: testValidatorRejectsInvalid (16500 ns)
+    TCS: [33mTestCase_testLeapYearRule[0m, time elapsed: 158800 ns, RESULT:
+    [[32m PASSED [0m] CASE: testLeapYearRule (8400 ns)
+    TCS: [33mTestCase_testWordListVersion[0m, time elapsed: 147300 ns, RESULT:
+    [[32m PASSED [0m] CASE: testWordListVersion (4500 ns)
+    TCS: [33mTestCase_testScenarioNormalAllValid[0m, time elapsed: 458300 ns, RESULT:
+    [[32m PASSED [0m] CASE: testScenarioNormalAllValid (298100 ns)
+    TCS: [33mTestCase_testScenarioBoundaryAllValid[0m, time elapsed: 409100 ns, RESULT:
+    [[32m PASSED [0m] CASE: testScenarioBoundaryAllValid (257200 ns)
+    TCS: [33mTestCase_testScenarioInvalidDetected[0m, time elapsed: 349000 ns, RESULT:
+    [[32m PASSED [0m] CASE: testScenarioInvalidDetected (187300 ns)
+    TCS: [33mTestCase_testScenarioTags[0m, time elapsed: 157700 ns, RESULT:
+    [[32m PASSED [0m] CASE: testScenarioTags (5200 ns)
+Summary: TOTAL: 17
+    [32mPASSED[0m: 17, [32mSKIPPED[0m: 0, ERROR: 0
+    [31mFAILED[0m: 0
+--------------------------------------------------------------------------------------------------
+Project tests finished, time elapsed: 58855900 ns, RESULT:
+TP: [33mcangjie_faker[0m.*, time elapsed: 58791500 ns, RESULT:
+    PASSED:
+    TP: [33mcangjie_faker.faker[0m, time elapsed: 7967700 ns
+    TP: [33mcangjie_faker.sqlstore[0m, time elapsed: 1315300 ns
+Summary: TOTAL: 19
+    [32mPASSED[0m: 19, [32mSKIPPED[0m: 0, ERROR: 0
+    [31mFAILED[0m: 0
+--------------------------------------------------------------------------------------------------
+[0J7[;r8[?25hcjpm test success
